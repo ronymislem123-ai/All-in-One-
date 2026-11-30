@@ -29,7 +29,7 @@ The 10-entry difference is unresolved. The overview also says five capabilities 
 - `webdesign-akquise`
 - `webdesign-angebot`
 
-### Projekt & Umsetzung (10)
+### Projekt & Umsetzung (11)
 - `brand-direction`
 - `care-report`
 - `kunden-onboarding`
@@ -42,7 +42,6 @@ The 10-entry difference is unresolved. The overview also says five capabilities 
 - `website-texter`
 - `website-transformation`
 
-> The source archive's own overview groups these skills under Projekt & Umsetzung; the file-level count is 11, so category totals in this document should be considered descriptive rather than reconciled.
 
 ### Agentur-Betrieb (8)
 - `agentur-marketing`
@@ -61,7 +60,7 @@ The 10-entry difference is unresolved. The overview also says five capabilities 
 - `omega-infinity-prompt-architect`
 - `slash-all`
 
-The source archive contains 32 user-authored files; category counts in the overview may differ because one group has a different count than the file-level listing. The import process must use filenames/frontmatter as the source of truth.
+The source archive contains 32 user-authored files. The category totals from the file-level inventory are 8 + 11 + 8 + 5 = 32; the import process uses filenames/frontmatter as the source of truth.
 
 ## 3. Routing policy — do not load everything
 
