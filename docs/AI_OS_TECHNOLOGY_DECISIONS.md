@@ -15,7 +15,7 @@ The current official Claude Code Agent SDK documentation distinguishes three sur
 
 **Decision for the first OMEGA release:** use the Agent SDK as the integration proof-of-concept because OMEGA is already a Node/TypeScript application and the owner wants local project control. Keep the runtime behind an adapter.
 
-**Do not hard-code this as the only future option.** Managed Agents is an officially documented beta with persistent sessions, streamed events, built-in tools, MCP, skills, budgets, permission policies and multi-agent orchestration. Before implementing a long-running cloud worker, run a small capability, privacy, pricing, retention and access-eligibility review against Managed Agents. If it meets requirements, it may reduce the custom runtime/sandbox burden.
+**Do not hard-code this as the only future option.** Managed Agents is an officially documented beta with persistent sessions, streamed events, built-in tools, MCP, skills, budgets, permission policies and multi-agent orchestration. Before implementing a long-running cloud worker, run a small capability, privacy, pricing, retention and access-eligibility review against Managed Agents. The current official overview marks this beta as not ZDR-eligible and not HIPAA-eligible; that is a material constraint for personal/customer data. If it meets requirements, it may reduce the custom runtime/sandbox burden.
 
 **Authentication constraint:** Agent SDK integrations must use supported API-key authentication unless Anthropic has explicitly approved another arrangement. Do not reuse claude.ai session cookies, consumer subscription login or undocumented authentication.
 
